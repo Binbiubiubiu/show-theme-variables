@@ -1,4 +1,6 @@
-# show-theme-colors
+
+
+# show-theme-variables
 
 ## Features
 
